@@ -6,8 +6,12 @@
 |----|----|----|
 | make tests | 27.223s | 528 |
 | make tests-cov | 38.614s | 528 |
+| make tests-ind | 1m17.907s | 528 |
 
 ## Breakdown Per Test File
+
+To generate the table below run `make tests-timing`. This target leverages 
+`make tests-ind` so expect to wait at least that long. To copy the output to the clipboard, I use `make tests-timing | xclip -sel clip`.
 
 | Method | Time | Tests Ran |
 |----|----|----|
@@ -118,3 +122,4 @@
 | ./dmn/BoolDecisionTest.py | 0.001s | 3 |
 | ./dmn/Dmn20151101VersionTest.py | 0.001s | 3 |
 | ./dmn/FeelNearMissNameTest.py | 0.001s | 3 |
+
