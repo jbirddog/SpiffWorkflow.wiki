@@ -5,6 +5,8 @@ in time while investigating the duration of the test suite. They are not meant t
 
 ## Overview
 
+tl;dr `make tests` used to take ~38 seconds on my machine, see current time below.
+
 Current:
 
 | Method | Time | Tests Ran |
@@ -177,14 +179,14 @@ We can see from the results that 2.9 out of ~3 seconds that the test takes is sp
 
 ## Improvements Made
 
-1. Changed `make tests` to skip coverage, saves ~11 seconds per run. If you need coverage `make tests-cov` is the same as the old `make tests`.
+1. Changed `make tests` to skip coverage, saves ~11s per run. If you need coverage `make tests-cov` is the same as the old `make tests`.
+1. Changed `TaskState` to not be an enum, saves ~4s per run. This is a proxy for a general perf improvement in the library.
 
 ## Musings
 
 ### Cross cutting
 
 1. cProfile shows time is spent in the date/time parsers in the PythonScriptEngine. For testing these could be treated like dependencies and stubbed.
-1. ~cProfile shows time is spent in the TaskState enum. Can the states just be uints?~ saved about ~4s on `make tests`
 
 ### Driver
 
