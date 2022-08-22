@@ -125,3 +125,56 @@ To generate the table below run `make tests-timing`. This target leverages
 | ./tests/SpiffWorkflow/dmn/BoolDecisionTest.py | 0.001s | 3 |
 | ./tests/SpiffWorkflow/dmn/Dmn20151101VersionTest.py | 0.001s | 3 |
 | ./tests/SpiffWorkflow/dmn/FeelNearMissNameTest.py | 0.001s | 3 |
+
+## More Granular Profiling
+
+`cProfile` seems useful for more granular profiling. Using the longest running test (at time of writing) as an example:
+
+```
+tests/SpiffWorkflow$ PYTHONPATH=../.. python -m cProfile -s tottime bpmn/events/ActionManagementTest.py 
+testRunThroughCancel (__main__.ActionManagementTest) ... ok
+testRunThroughCancelAfterApproved (__main__.ActionManagementTest) ... ok
+testRunThroughCancelAfterWorkStarted (__main__.ActionManagementTest) ... ok
+testRunThroughHappy (__main__.ActionManagementTest) ... ok
+testRunThroughOverdue (__main__.ActionManagementTest) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 3.090s
+
+OK
+         1461151 function calls (1423559 primitive calls) in 3.742 seconds
+
+   Ordered by: internal time
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+        4    2.905    0.726    2.905    0.726 {built-in method time.sleep}
+    88323    0.087    0.000    0.193    0.000 enum.py:986(__and__)
+   184629    0.061    0.000    0.104    0.000 enum.py:359(__call__)
+     1455    0.042    0.000    0.042    0.000 util.py:59(<lambda>)
+   184616    0.039    0.000    0.040    0.000 enum.py:678(__new__)
+5385/2322    0.038    0.000    0.183    0.000 _regex_core.py:426(parse_sequence)
+     1909    0.022    0.000    0.454    0.000 regex.py:451(_compile)
+    17167    0.022    0.000    0.063    0.000 _regex_core.py:2487(__init__)
+       84    0.019    0.000    0.019    0.000 {built-in method builtins.compile}
+     4547    0.017    0.000    0.052    0.000 task.py:174(_next)
+
+ ....
+
+```
+
+We can see from the results that 2.9 out of ~3 seconds that the test takes is spent inside `time.sleep`.
+
+## Improvements Made
+
+1. Changed `make tests` to skip coverage, saves ~11 seconds per run. If you need coverage `make tests-cov` is the same as the old `make tests`.
+
+## Musings
+
+### Cross cutting
+
+1. cProfile shows time is spent in the date/time parsers in the PythonScriptEngine. For testing these could be treated like dependencies and stubbed.
+1. cProfile shows time is spent in the TaskState enum. Can the states just be uints?
+
+### Driver
+
+1. Using `-qb` instead of `-v` for `make tests` saves ~500ms. Won't move the needle now but could be useful at some point.
