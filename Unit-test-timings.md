@@ -5,20 +5,20 @@ in time while investigating the duration of the test suite. They are not meant t
 
 ## Overview
 
-Original:
-
-| Method | Time | Tests Ran |
-|----|----|----|
-| make tests | 27.223s | 528 |
-| make tests-cov | 38.614s | 528 |
-| make tests-ind | 1m17.907s | 528 |
-
 Current:
 
 | Method | Time | Tests Ran |
 |----|----|----|
 | make tests | 23.131s | 528 |
 | make tests-cov | 30.894s | 528 |
+| make tests-ind | 1m14.859s | 528 |
+
+Original:
+
+| Method | Time | Tests Ran |
+|----|----|----|
+| make tests | 27.223s | 528 |
+| make tests-cov | 38.614s | 528 |
 | make tests-ind | 1m17.907s | 528 |
 
 ## Breakdown Per Test File
