@@ -1,5 +1,8 @@
 # Unit test times
 
+The times reported on this page reflect snapshots taken at various points 
+in time while investigating the duration of the test suite. They are not meant to be methodical, but should help point out areas of improvement.
+
 ## Overview
 
 | Method | Time | Tests Ran |
