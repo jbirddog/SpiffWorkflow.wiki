@@ -5,23 +5,15 @@ in time while investigating the duration of the test suite. They are not meant t
 
 ## Overview
 
-tl;dr `make tests` used to take ~38 seconds on my machine, see current time below.
+`make tests` used to take ~38 seconds on my machine, which felt long during development. To help shorten dev cycles the original `make tests` was renamed to `make tests-cov` and a new `make tests` was added that did not generate coverage reports. A `make tests-ind` target was added to run each test file individually. `make tests-timing` was added to take the individual test times and generate a sorted report (which is displayed below). Once the longest tests were identified `cProfile` was used to determine where the time was being spent in each file.
 
-Current:
+This is an ongoing effort, but the current times are:
 
 | Method | Time | Tests Ran |
 |----|----|----|
 | make tests | 16.235s | 528 |
 | make tests-cov | 24.715s | 528 |
 | make tests-ind | 1m06.911s | 528 |
-
-Original:
-
-| Method | Time | Tests Ran |
-|----|----|----|
-| make tests | 27.223s | 528 |
-| make tests-cov | 38.614s | 528 |
-| make tests-ind | 1m17.907s | 528 |
 
 ## Breakdown Per Test File
 
