@@ -15,7 +15,15 @@ This is an ongoing effort, but the current times are:
 | make tests-cov | 24.715s | 528 |
 | make tests-ind | 1m06.911s | 528 |
 
-## Breakdown Per Test File
+## Improvements Made
+
+1. Changed `make tests` to skip coverage, saves ~11s per run. If you need coverage `make tests-cov` is the same as the old `make tests`.
+1. Changed `TaskState` to not be an enum, saves ~4s per run. This is a proxy for a general perf improvement in the library.
+1. Reduced sleep times in `ActionManagementTest.py`, saves ~3s per run.
+1. Reduced sleep times in `TimerCycleStartTest.py`, saves ~2s per run.
+1. Reduced sleep times in `TimerCycleTest.py`, saves ~2s per run.
+
+## Timing Per Test File
 
 To generate the table below run `make tests-timing`. This target leverages 
 `make tests-ind` so expect to wait at least that long. To copy the output to the clipboard, I use `make tests-timing | xclip -sel clip`.
@@ -129,15 +137,6 @@ To generate the table below run `make tests-timing`. This target leverages
 | ./tests/SpiffWorkflow/dmn/BoolDecisionTest.py | 0.001s | 3 |
 | ./tests/SpiffWorkflow/dmn/Dmn20151101VersionTest.py | 0.001s | 3 |
 | ./tests/SpiffWorkflow/dmn/FeelNearMissNameTest.py | 0.001s | 3 |
-
-
-## Improvements Made
-
-1. Changed `make tests` to skip coverage, saves ~11s per run. If you need coverage `make tests-cov` is the same as the old `make tests`.
-1. Changed `TaskState` to not be an enum, saves ~4s per run. This is a proxy for a general perf improvement in the library.
-1. Reduced sleep times in `ActionManagementTest.py`, saves ~3s per run.
-1. Reduced sleep times in `TimerCycleStartTest.py`, saves ~2s per run.
-1. Reduced sleep times in `TimerCycleTest.py`, saves ~2s per run.
 
 ## Musings
 
