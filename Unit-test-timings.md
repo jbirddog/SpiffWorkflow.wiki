@@ -11,9 +11,9 @@ This is an ongoing effort, but the current times are:
 
 | Method | Time | Tests Ran |
 |----|----|----|
-| make tests | 13.098s | 528 |
-| make tests-cov | 20.508s | 528 |
-| make tests-ind | 1m03.796s | 528 |
+| make tests | 11.517s | 528 |
+| make tests-cov | 18.508s | 528 |
+| make tests-ind | 1m02.528s | 528 |
 
 ## Improvements Made
 
@@ -36,77 +36,77 @@ To generate the table below run `make tests-timing`. This target leverages
 
 | Method | Time | Tests Ran |
 |----|----|----|
-| ./tests/SpiffWorkflow/bpmn/ParallelTest.py | 2.071s | 32 |
-| ./tests/SpiffWorkflow/serializer/jsonTest.py | 0.897s | 3 |
-| ./tests/SpiffWorkflow/bpmn/TooManyLoopsTest.py | 0.829s | 4 |
-| ./tests/SpiffWorkflow/bpmn/events/TimerDateTest.py | 0.704s | 2 |
-| ./tests/SpiffWorkflow/bpmn/events/TimerDurationTest.py | 0.644s | 2 |
+| ./tests/SpiffWorkflow/bpmn/ParallelTest.py | 1.903s | 32 |
+| ./tests/SpiffWorkflow/serializer/jsonTest.py | 0.896s | 3 |
+| ./tests/SpiffWorkflow/bpmn/TooManyLoopsTest.py | 0.831s | 4 |
 | ./tests/SpiffWorkflow/specs/ExecuteTest.py | 0.507s | 19 |
 | ./tests/SpiffWorkflow/serializer/xmlTest.py | 0.484s | 2 |
-| ./tests/SpiffWorkflow/bpmn/NITimerDurationBoundaryTest.py | 0.465s | 2 |
-| ./tests/SpiffWorkflow/bpmn/events/TimerIntermediateTest.py | 0.431s | 6 |
-| ./tests/SpiffWorkflow/serializer/dictTest.py | 0.395s | 2 |
-| ./tests/SpiffWorkflow/camunda/ResetTokenNestedParallelTest.py | 0.257s | 4 |
-| ./tests/SpiffWorkflow/bpmn/events/MessageBoundaryEventTest.py | 0.256s | 2 |
-| ./tests/SpiffWorkflow/bpmn/events/MessageNonInterruptTest.py | 0.244s | 6 |
-| ./tests/SpiffWorkflow/bpmn/events/TimerDurationBoundaryOnTaskTest.py | 0.241s | 2 |
-| ./tests/SpiffWorkflow/bpmn/CallActivitySubProcessPropTest.py | 0.182s | 5 |
-| ./tests/SpiffWorkflow/serializer/baseTest.py | 0.169s | 2 |
-| ./tests/SpiffWorkflow/bpmn/events/MessageInterruptsTest.py | 0.157s | 4 |
-| ./tests/SpiffWorkflow/bpmn/events/TimerCycleStartTest.py | 0.149s | 2 |
+| ./tests/SpiffWorkflow/bpmn/NITimerDurationBoundaryTest.py | 0.480s | 2 |
+| ./tests/SpiffWorkflow/bpmn/events/TimerIntermediateTest.py | 0.425s | 6 |
+| ./tests/SpiffWorkflow/serializer/dictTest.py | 0.393s | 2 |
+| ./tests/SpiffWorkflow/camunda/ResetTokenNestedParallelTest.py | 0.258s | 4 |
+| ./tests/SpiffWorkflow/bpmn/events/MessageNonInterruptTest.py | 0.246s | 6 |
+| ./tests/SpiffWorkflow/bpmn/events/MessageBoundaryEventTest.py | 0.228s | 2 |
+| ./tests/SpiffWorkflow/bpmn/events/TimerDurationBoundaryOnTaskTest.py | 0.222s | 2 |
+| ./tests/SpiffWorkflow/bpmn/CallActivitySubProcessPropTest.py | 0.176s | 5 |
+| ./tests/SpiffWorkflow/bpmn/events/TimerCycleTest.py | 0.173s | 2 |
+| ./tests/SpiffWorkflow/serializer/baseTest.py | 0.168s | 2 |
+| ./tests/SpiffWorkflow/bpmn/events/MessageInterruptsTest.py | 0.156s | 4 |
+| ./tests/SpiffWorkflow/bpmn/events/TimerCycleStartTest.py | 0.148s | 2 |
 | ./tests/SpiffWorkflow/camunda/ResetTokenParallelMatrixTest.py | 0.145s | 4 |
-| ./tests/SpiffWorkflow/bpmn/events/TimerDurationBoundaryTest.py | 0.143s | 2 |
-| ./tests/SpiffWorkflow/bpmn/events/TimerCycleTest.py | 0.140s | 2 |
-| ./tests/SpiffWorkflow/bpmn/events/MessageNonInterruptsSpTest.py | 0.129s | 4 |
+| ./tests/SpiffWorkflow/bpmn/events/TimerDateTest.py | 0.144s | 2 |
+| ./tests/SpiffWorkflow/bpmn/events/TimerDurationBoundaryTest.py | 0.140s | 2 |
+| ./tests/SpiffWorkflow/bpmn/events/MessageNonInterruptsSpTest.py | 0.130s | 4 |
 | ./tests/SpiffWorkflow/bpmn/events/ActionManagementTest.py | 0.117s | 5 |
-| ./tests/SpiffWorkflow/docTest.py | 0.086s | 2 |
-| ./tests/SpiffWorkflow/camunda/MultiInstanceArrayTest.py | 0.078s | 7 |
-| ./tests/SpiffWorkflow/bpmn/BpmnWorkflowSerializerTest.py | 0.077s | 17 |
-| ./tests/SpiffWorkflow/bpmn/events/MessagesTest.py | 0.075s | 2 |
-| ./tests/SpiffWorkflow/specs/WorkflowSpecTest.py | 0.072s | 7 |
-| ./tests/SpiffWorkflow/bpmn/SwimLaneTest.py | 0.067s | 2 |
+| ./tests/SpiffWorkflow/docTest.py | 0.085s | 2 |
+| ./tests/SpiffWorkflow/camunda/MultiInstanceArrayTest.py | 0.077s | 7 |
+| ./tests/SpiffWorkflow/bpmn/BpmnWorkflowSerializerTest.py | 0.071s | 17 |
+| ./tests/SpiffWorkflow/specs/WorkflowSpecTest.py | 0.066s | 7 |
+| ./tests/SpiffWorkflow/bpmn/events/MessagesTest.py | 0.064s | 2 |
+| ./tests/SpiffWorkflow/bpmn/events/TimerDurationTest.py | 0.064s | 2 |
+| ./tests/SpiffWorkflow/bpmn/SwimLaneTest.py | 0.058s | 2 |
 | ./tests/SpiffWorkflow/bpmn/ExculsiveGatewayNonDefaultPathIntoMultiTest.py | 0.056s | 2 |
-| ./tests/SpiffWorkflow/bpmn/events/TransactionSubprocssTest.py | 0.053s | 5 |
+| ./tests/SpiffWorkflow/bpmn/events/TransactionSubprocssTest.py | 0.056s | 5 |
 | ./tests/SpiffWorkflow/serializer/prettyxmlTest.py | 0.052s | 2 |
 | ./tests/SpiffWorkflow/bpmn/events/CallActivityMessageTest.py | 0.051s | 2 |
-| ./tests/SpiffWorkflow/camunda/MultiInstanceParallelArrayTest.py | 0.042s | 2 |
-| ./tests/SpiffWorkflow/bpmn/events/StartMessageEventTest.py | 0.039s | 2 |
-| ./tests/SpiffWorkflow/camunda/ResetTokenTest.py | 0.039s | 4 |
-| ./tests/SpiffWorkflow/camunda/ClashingNameTest.py | 0.038s | 4 |
-| ./tests/SpiffWorkflow/bpmn/ParallelWithScriptTest.py | 0.037s | 5 |
-| ./tests/SpiffWorkflow/camunda/ResetTokenSubWorkflowTest.py | 0.037s | 2 |
-| ./tests/SpiffWorkflow/bpmn/SubWorkflowMultiTest.py | 0.035s | 3 |
-| ./tests/SpiffWorkflow/camunda/ExclusiveGatewayPMITest.py | 0.033s | 4 |
+| ./tests/SpiffWorkflow/camunda/MultiInstanceParallelArrayTest.py | 0.043s | 2 |
+| ./tests/SpiffWorkflow/bpmn/events/StartMessageEventTest.py | 0.042s | 2 |
+| ./tests/SpiffWorkflow/camunda/ClashingNameTest.py | 0.039s | 4 |
+| ./tests/SpiffWorkflow/camunda/ResetTokenSubWorkflowTest.py | 0.038s | 2 |
+| ./tests/SpiffWorkflow/camunda/ResetTokenTest.py | 0.038s | 4 |
+| ./tests/SpiffWorkflow/bpmn/ParallelWithScriptTest.py | 0.034s | 5 |
 | ./tests/SpiffWorkflow/camunda/SubWorkflowTest.py | 0.033s | 3 |
+| ./tests/SpiffWorkflow/camunda/ExclusiveGatewayPMITest.py | 0.032s | 4 |
 | ./tests/SpiffWorkflow/dmn/BoxDeepCopyTest.py | 0.032s | 3 |
 | ./tests/SpiffWorkflow/bpmn/AntiLoopTaskTest.py | 0.031s | 2 |
-| ./tests/SpiffWorkflow/bpmn/PythonScriptEngineTest.py | 0.030s | 13 |
+| ./tests/SpiffWorkflow/bpmn/SubWorkflowMultiTest.py | 0.030s | 3 |
 | ./tests/SpiffWorkflow/camunda/ResetTokenMIParallelTest.py | 0.030s | 2 |
+| ./tests/SpiffWorkflow/bpmn/PythonScriptEngineTest.py | 0.029s | 13 |
 | ./tests/SpiffWorkflow/PatternTest.py | 0.027s | 2 |
-| ./tests/SpiffWorkflow/bpmn/events/CancelBoundaryEventTest.py | 0.025s | 3 |
+| ./tests/SpiffWorkflow/bpmn/events/CancelBoundaryEventTest.py | 0.023s | 3 |
+| ./tests/SpiffWorkflow/bpmn/ResetSubProcessTest.py | 0.022s | 2 |
 | ./tests/SpiffWorkflow/camunda/DefaultGatewayPMITest.py | 0.022s | 2 |
 | ./tests/SpiffWorkflow/dmn/FeelKwargsParameterTest.py | 0.022s | 5 |
 | ./tests/SpiffWorkflow/bpmn/MultiInstanceTest.py | 0.021s | 3 |
-| ./tests/SpiffWorkflow/bpmn/ResetSubProcessTest.py | 0.020s | 2 |
 | ./tests/SpiffWorkflow/bpmn/NavListExclusiveGatewayTest.py | 0.020s | 4 |
 | ./tests/SpiffWorkflow/dmn/FeelDateDecisionTest.py | 0.020s | 5 |
 | ./tests/SpiffWorkflow/bpmn/NavListParallelGatewayTest.py | 0.019s | 3 |
 | ./tests/SpiffWorkflow/bpmn/MultiInstanceParallelCondTest.py | 0.018s | 2 |
 | ./tests/SpiffWorkflow/spiff/PrescriptPostscriptTest.py | 0.016s | 4 |
 | ./tests/SpiffWorkflow/dmn/FeelBusinessRuleTaskParserTest.py | 0.015s | 3 |
-| ./tests/SpiffWorkflow/bpmn/NavLeadFrogTest.py | 0.014s | 2 |
 | ./tests/SpiffWorkflow/dmn/DMNDictTest.py | 0.014s | 3 |
 | ./tests/SpiffWorkflow/bpmn/LoopTaskTest.py | 0.013s | 2 |
+| ./tests/SpiffWorkflow/bpmn/NavLeadFrogTest.py | 0.013s | 2 |
 | ./tests/SpiffWorkflow/dmn/Dmn20191111VersionTest.py | 0.013s | 4 |
-| ./tests/SpiffWorkflow/bpmn/SameNameBugTest.py | 0.011s | 2 |
-| ./tests/SpiffWorkflow/camunda/serializer/CamundaExtensionsTest.py | 0.011s | 6 |
 | ./tests/SpiffWorkflow/dmn/BpmnDmnParserTest.py | 0.011s | 4 |
 | ./tests/SpiffWorkflow/dmn/DMNCustomScriptTest.py | 0.011s | 3 |
+| ./tests/SpiffWorkflow/bpmn/SameNameBugTest.py | 0.010s | 2 |
+| ./tests/SpiffWorkflow/camunda/ResetTokenParallelTaskCountTest.py | 0.010s | 2 |
+| ./tests/SpiffWorkflow/camunda/serializer/CamundaExtensionsTest.py | 0.010s | 6 |
+| ./tests/SpiffWorkflow/bpmn/FeelExpressionEngineTest.py | 0.009s | 2 |
+| ./tests/SpiffWorkflow/bpmn/DataObjectReferenceTest.py | 0.009s | 3 |
 | ./tests/SpiffWorkflow/bpmn/ExternalMessageBoundaryEventTest.py | 0.009s | 2 |
-| ./tests/SpiffWorkflow/camunda/ResetTokenParallelTaskCountTest.py | 0.009s | 2 |
 | ./tests/SpiffWorkflow/specs/SubWorkflowTest.py | 0.009s | 7 |
-| ./tests/SpiffWorkflow/bpmn/FeelExpressionEngineTest.py | 0.008s | 2 |
-| ./tests/SpiffWorkflow/bpmn/DataObjectReferenceTest.py | 0.008s | 3 |
 | ./tests/SpiffWorkflow/bpmn/LoopBackNavTest.py | 0.007s | 2 |
 | ./tests/SpiffWorkflow/dmn/FeelStringDecisionTest.py | 0.007s | 4 |
 | ./tests/SpiffWorkflow/dmn/InvalidBusinessRuleTaskParserTest.py | 0.007s | 2 |
@@ -115,9 +115,9 @@ To generate the table below run `make tests-timing`. This target leverages
 | ./tests/SpiffWorkflow/dmn/FeelBoolDecisionTest.py | 0.006s | 3 |
 | ./tests/SpiffWorkflow/dmn/DmnFailVersionTest.py | 0.006s | 4 |
 | ./tests/SpiffWorkflow/bpmn/NavListBacktrackTest.py | 0.005s | 2 |
-| ./tests/SpiffWorkflow/bpmn/ClashingName2Test.py | 0.005s | 4 |
 | ./tests/SpiffWorkflow/spiff/SpiffPropertiesTest.py | 0.005s | 2 |
 | ./tests/SpiffWorkflow/bpmn/ParserTest.py | 0.004s | 2 |
+| ./tests/SpiffWorkflow/bpmn/ClashingName2Test.py | 0.004s | 4 |
 | ./tests/SpiffWorkflow/WorkflowTest.py | 0.004s | 2 |
 | ./tests/SpiffWorkflow/specs/MergeTest.py | 0.003s | 19 |
 | ./tests/SpiffWorkflow/dmn/LongOrDoubleRangeTest.py | 0.003s | 4 |
@@ -128,12 +128,12 @@ To generate the table below run `make tests-timing`. This target leverages
 | ./tests/SpiffWorkflow/specs/DeepMergeTest.py | 0.002s | 22 |
 | ./tests/SpiffWorkflow/specs/TransformTest.py | 0.002s | 19 |
 | ./tests/SpiffWorkflow/specs/CeleryTest.py | 0.002s | 21 |
+| ./tests/SpiffWorkflow/specs/JoinTest.py | 0.002s | 18 |
 | ./tests/SpiffWorkflow/dmn/IntegerDecisionRangeTest.py | 0.002s | 4 |
 | ./tests/SpiffWorkflow/dmn/FeelStringIntegerDecisionTest.py | 0.002s | 5 |
 | ./tests/SpiffWorkflow/dmn/FeelListDecisionTest.py | 0.002s | 5 |
 | ./tests/SpiffWorkflow/camunda/specs/UserTaskSpecTest.py | 0.001s | 9 |
 | ./tests/SpiffWorkflow/specs/TaskSpecTest.py | 0.001s | 9 |
-| ./tests/SpiffWorkflow/specs/JoinTest.py | 0.001s | 18 |
 | ./tests/SpiffWorkflow/dmn/DictDecisionTest.py | 0.001s | 2 |
 | ./tests/SpiffWorkflow/dmn/LongDoubleComparisonTest.py | 0.001s | 3 |
 | ./tests/SpiffWorkflow/dmn/StringDecisionTest.py | 0.001s | 4 |
@@ -143,7 +143,6 @@ To generate the table below run `make tests-timing`. This target leverages
 | ./tests/SpiffWorkflow/dmn/BoolDecisionTest.py | 0.001s | 3 |
 | ./tests/SpiffWorkflow/dmn/Dmn20151101VersionTest.py | 0.001s | 3 |
 | ./tests/SpiffWorkflow/dmn/FeelNearMissNameTest.py | 0.001s | 3 |
-
 
 ## Musings
 
