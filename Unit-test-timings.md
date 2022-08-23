@@ -26,6 +26,7 @@ This is an ongoing effort, but the current times are:
 1. Reduced sleep times in `TimerDurationBoundaryTest.py`, saves ~1s per run.
 1. Reduced sleep times in `TimerDurationBoundaryOnTaskTest.py`, saves ~1s per run.
 1. Reduced sleep times in `TimerDateTest.py`, saves ~0.5s per run.
+1. Reduced sleep times in `TimerDurationTest.py`, saves ~0.5s per run.
 
 ## Timing Per Test File
 
