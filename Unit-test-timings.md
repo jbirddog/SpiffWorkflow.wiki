@@ -22,6 +22,7 @@ This is an ongoing effort, but the current times are:
 1. Reduced sleep times in `ActionManagementTest.py`, saves ~3s per run.
 1. Reduced sleep times in `TimerCycleStartTest.py`, saves ~2s per run.
 1. Reduced sleep times in `TimerCycleTest.py`, saves ~2s per run.
+1. Reduced sleep times in `MessageBoundaryEventTest.py`, saves ~1s per run.
 
 ## Timing Per Test File
 
