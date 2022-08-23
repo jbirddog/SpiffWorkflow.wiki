@@ -11,7 +11,7 @@ Current:
 
 | Method | Time | Tests Ran |
 |----|----|----|
-| make tests | 23.131s | 528 |
+| make tests | 20.246s | 528 |
 | make tests-cov | 30.894s | 528 |
 | make tests-ind | 1m14.859s | 528 |
 
@@ -138,6 +138,11 @@ To generate the table below run `make tests-timing`. This target leverages
 | ./tests/SpiffWorkflow/dmn/Dmn20151101VersionTest.py | 0.001s | 3 |
 | ./tests/SpiffWorkflow/dmn/FeelNearMissNameTest.py | 0.001s | 3 |
 
+## Improvements Made
+
+1. Changed `make tests` to skip coverage, saves ~11s per run. If you need coverage `make tests-cov` is the same as the old `make tests`.
+1. Changed `TaskState` to not be an enum, saves ~4s per run. This is a proxy for a general perf improvement in the library.
+1. Reduced sleep times in `ActionManagementTest.py`, saves ~3s per run.
 
 ## More Granular Profiling
 
@@ -175,12 +180,7 @@ OK
 
 ```
 
-We can see from the results that 2.9 out of ~3 seconds that the test takes is spent inside `time.sleep`.
-
-## Improvements Made
-
-1. Changed `make tests` to skip coverage, saves ~11s per run. If you need coverage `make tests-cov` is the same as the old `make tests`.
-1. Changed `TaskState` to not be an enum, saves ~4s per run. This is a proxy for a general perf improvement in the library.
+We can see from the results that 2.9 out of ~3 seconds that the test takes is spent inside `time.sleep`. edit: this has been fixed.
 
 ## Musings
 
