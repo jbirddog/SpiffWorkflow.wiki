@@ -11,9 +11,9 @@ This is an ongoing effort, but the current times are:
 
 | Method | Time | Tests Ran |
 |----|----|----|
-| make tests | 10.598s | 528 |
-| make tests-cov | 16.841s | 528 |
-| make tests-ind | 1m02.528s | 528 |
+| make tests | 10.598s | 525 |
+| make tests-cov | 16.841s | 525 |
+| make tests-ind | 1m02.528s | 525 |
 
 ## Improvements Made
 
