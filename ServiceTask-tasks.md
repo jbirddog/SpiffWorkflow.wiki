@@ -3,3 +3,4 @@
 1. Deploy [connector-proxy-status-im](https://github.com/sartography/connector-proxy-status-im/) to staging. It has all the oauth handling. I needed a `SECRET_KEY` env var added for the session library. Not sure if what is in `./bin/deploy` will work or not. Locally for me it is in a `config.py` that is .gitignore'd.
 1. My [fork of the xero-python starter app](https://github.com/jbirddog/xero-python-oauth2-starter/tree/cmd) has example code for how the oauth flow is done via the connector proxy. Note my changes are in the `cmd` branch, not main.
 1. Some UI is needed to allow adding secrets. There is an api similar to that used to populate the connector dropdown - but for auth flows @ http://{CONNECTOR_PROXY_URL}/v1/auths
+1. There is a SpiffWorkflow [bug fix](https://github.com/sartography/SpiffWorkflow/pull/233) that needs to be merged, then backend poetry update + deploy. This allows script variables to be used for service task parameters.
